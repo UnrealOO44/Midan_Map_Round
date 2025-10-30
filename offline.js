@@ -1,0 +1,33 @@
+﻿{
+	"version": 1761852803,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/road_maphdbw-sheet0.png",
+		"images/redplayer-sheet0.png",
+		"images/greenplayer-sheet0.png",
+		"images/bg-sheet0.png",
+		"images/city_-sheet0.png",
+		"images/city_-sheet1.png",
+		"images/city_-sheet2.png",
+		"images/city_2-sheet0.png",
+		"images/city_2-sheet1.png",
+		"images/city_2-sheet2.png",
+		"images/city_3-sheet0.png",
+		"images/city_3-sheet1.png",
+		"images/city_3-sheet2.png",
+		"images/hostviewafterquestionanswerresultviewdark-sheet0.png",
+		"images/battleground-sheet0.png",
+		"images/red_win-sheet0.png",
+		"images/green_win-sheet0.png",
+		"images/road_maphdbw2-sheet0.png",
+		"icon-16.png",
+		"icon-32.png",
+		"icon-114.png",
+		"icon-128.png",
+		"icon-256.png",
+		"loading-logo.png"
+	]
+}
